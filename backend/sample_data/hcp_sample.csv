@@ -1,0 +1,129 @@
+hcp_id,hcp_name,city,region,lat,lng,specialty,rx_potential,workload,current_rep,travel_time
+HCP0001,Dr. Sunita Menon,Chennai,Chennai East,12.9327,80.2282,Endocrinology,427,42,REP001,18
+HCP0002,Dr. Vikram Reddy,Chennai,Chennai East,12.9527,80.2282,Oncology,469,39,REP001,20
+HCP0003,Dr. Deepa Nair,Chennai,Chennai East,12.9727,80.2282,Internal Medicine,511,48,REP001,22
+HCP0004,Dr. Karthik Rao,Chennai,Chennai East,12.9927,80.2282,Neurology,553,45,REP001,24
+HCP0005,Dr. Meera Kumar,Chennai,Chennai East,12.9327,80.2532,Pulmonology,595,54,REP001,26
+HCP0006,Dr. Rahul Shah,Chennai,Chennai East,12.9527,80.2532,Cardiology,637,51,REP001,28
+HCP0007,Dr. Anita Pillai,Chennai,Chennai East,12.9727,80.2532,Endocrinology,679,56,REP001,30
+HCP0008,Dr. Suresh Gupta,Chennai,Chennai East,12.9927,80.2532,Oncology,721,57,REP001,32
+HCP0009,Dr. Priya Desai,Chennai,Chennai East,12.9627,80.2882,Internal Medicine,483,26,REP002,18
+HCP0010,Dr. Arvind Iyer,Chennai,Chennai East,12.9827,80.2882,Neurology,525,27,REP002,20
+HCP0011,Dr. Sunita Menon,Chennai,Chennai East,13.0027,80.2882,Pulmonology,567,32,REP002,22
+HCP0012,Dr. Vikram Reddy,Chennai,Chennai East,13.0227,80.2882,Cardiology,609,33,REP002,24
+HCP0013,Dr. Deepa Nair,Chennai,Chennai East,12.9627,80.3132,Endocrinology,651,38,REP002,26
+HCP0014,Dr. Karthik Rao,Chennai,Chennai East,12.9827,80.3132,Oncology,693,39,REP002,28
+HCP0015,Dr. Meera Kumar,Chennai,Chennai East,13.0027,80.3132,Internal Medicine,735,44,REP002,30
+HCP0016,Dr. Rahul Shah,Chennai,Chennai East,13.0227,80.3132,Neurology,777,45,REP002,32
+HCP0017,Dr. Anita Pillai,Chennai,Chennai West,13.0127,80.2282,Pulmonology,539,42,REP003,18
+HCP0018,Dr. Suresh Gupta,Chennai,Chennai West,13.0327,80.2282,Cardiology,581,39,REP003,20
+HCP0019,Dr. Priya Desai,Chennai,Chennai West,13.0527,80.2282,Endocrinology,623,48,REP003,22
+HCP0020,Dr. Arvind Iyer,Chennai,Chennai West,13.0727,80.2282,Oncology,665,45,REP003,24
+HCP0021,Dr. Sunita Menon,Chennai,Chennai West,13.0127,80.2532,Internal Medicine,707,54,REP003,26
+HCP0022,Dr. Vikram Reddy,Chennai,Chennai West,13.0327,80.2532,Neurology,749,51,REP003,28
+HCP0023,Dr. Deepa Nair,Chennai,Chennai West,13.0527,80.2532,Pulmonology,791,56,REP003,30
+HCP0024,Dr. Karthik Rao,Chennai,Chennai West,13.0727,80.2532,Cardiology,833,57,REP003,32
+HCP0025,Dr. Meera Kumar,Chennai,Chennai West,13.0427,80.2882,Endocrinology,595,26,REP004,18
+HCP0026,Dr. Rahul Shah,Chennai,Chennai West,13.0627,80.2882,Oncology,637,27,REP004,20
+HCP0027,Dr. Anita Pillai,Chennai,Chennai West,13.0827,80.2882,Internal Medicine,679,32,REP004,22
+HCP0028,Dr. Suresh Gupta,Chennai,Chennai West,13.1027,80.2882,Neurology,721,33,REP004,24
+HCP0029,Dr. Priya Desai,Chennai,Chennai West,13.0427,80.3132,Pulmonology,763,38,REP004,26
+HCP0030,Dr. Arvind Iyer,Chennai,Chennai West,13.0627,80.3132,Cardiology,805,39,REP004,28
+HCP0031,Dr. Sunita Menon,Chennai,Chennai West,13.0827,80.3132,Endocrinology,847,44,REP004,30
+HCP0032,Dr. Vikram Reddy,Chennai,Chennai West,13.1027,80.3132,Oncology,889,45,REP004,32
+HCP0033,Dr. Deepa Nair,Chennai,Chennai North,13.0927,80.2282,Internal Medicine,651,42,REP005,18
+HCP0034,Dr. Karthik Rao,Chennai,Chennai North,13.1127,80.2282,Neurology,693,39,REP005,20
+HCP0035,Dr. Meera Kumar,Chennai,Chennai North,13.1327,80.2282,Pulmonology,735,48,REP005,22
+HCP0036,Dr. Rahul Shah,Chennai,Chennai North,13.1527,80.2282,Cardiology,777,45,REP005,24
+HCP0037,Dr. Anita Pillai,Chennai,Chennai North,13.0927,80.2532,Endocrinology,819,54,REP005,26
+HCP0038,Dr. Suresh Gupta,Chennai,Chennai North,13.1127,80.2532,Oncology,861,51,REP005,28
+HCP0039,Dr. Priya Desai,Chennai,Chennai North,13.1327,80.2532,Internal Medicine,903,56,REP005,30
+HCP0040,Dr. Arvind Iyer,Chennai,Chennai North,13.1527,80.2532,Neurology,945,57,REP005,32
+HCP0041,Dr. Sunita Menon,Chennai,Chennai North,13.1227,80.2882,Pulmonology,707,26,REP006,18
+HCP0042,Dr. Vikram Reddy,Chennai,Chennai North,13.1427,80.2882,Cardiology,749,27,REP006,20
+HCP0043,Dr. Deepa Nair,Chennai,Chennai North,13.1627,80.2882,Endocrinology,791,32,REP006,22
+HCP0044,Dr. Karthik Rao,Chennai,Chennai North,13.1827,80.2882,Oncology,833,33,REP006,24
+HCP0045,Dr. Meera Kumar,Chennai,Chennai North,13.1227,80.3132,Internal Medicine,875,38,REP006,26
+HCP0046,Dr. Rahul Shah,Chennai,Chennai North,13.1427,80.3132,Neurology,917,39,REP006,28
+HCP0047,Dr. Anita Pillai,Chennai,Chennai North,13.1627,80.3132,Pulmonology,959,44,REP006,30
+HCP0048,Dr. Suresh Gupta,Chennai,Chennai North,13.1827,80.3132,Cardiology,1001,45,REP006,32
+HCP0049,Dr. Priya Desai,Chennai,Chennai South,13.1727,80.2282,Endocrinology,763,42,REP007,18
+HCP0050,Dr. Arvind Iyer,Chennai,Chennai South,13.1927,80.2282,Oncology,805,39,REP007,20
+HCP0051,Dr. Sunita Menon,Chennai,Chennai South,13.2127,80.2282,Internal Medicine,847,48,REP007,22
+HCP0052,Dr. Vikram Reddy,Chennai,Chennai South,13.2327,80.2282,Neurology,889,45,REP007,24
+HCP0053,Dr. Deepa Nair,Chennai,Chennai South,13.1727,80.2532,Pulmonology,931,54,REP007,26
+HCP0054,Dr. Karthik Rao,Chennai,Chennai South,13.1927,80.2532,Cardiology,973,51,REP007,28
+HCP0055,Dr. Meera Kumar,Chennai,Chennai South,13.2127,80.2532,Endocrinology,1015,56,REP007,30
+HCP0056,Dr. Rahul Shah,Chennai,Chennai South,13.2327,80.2532,Oncology,1057,57,REP007,32
+HCP0057,Dr. Anita Pillai,Chennai,Chennai South,13.2027,80.2882,Internal Medicine,819,26,REP008,18
+HCP0058,Dr. Suresh Gupta,Chennai,Chennai South,13.2227,80.2882,Neurology,861,27,REP008,20
+HCP0059,Dr. Priya Desai,Chennai,Chennai South,13.2427,80.2882,Pulmonology,903,32,REP008,22
+HCP0060,Dr. Arvind Iyer,Chennai,Chennai South,13.2627,80.2882,Cardiology,945,33,REP008,24
+HCP0061,Dr. Sunita Menon,Chennai,Chennai South,13.2027,80.3132,Endocrinology,987,38,REP008,26
+HCP0062,Dr. Vikram Reddy,Chennai,Chennai South,13.2227,80.3132,Oncology,1029,39,REP008,28
+HCP0063,Dr. Deepa Nair,Chennai,Chennai South,13.2427,80.3132,Internal Medicine,1071,44,REP008,30
+HCP0064,Dr. Karthik Rao,Chennai,Chennai South,13.2627,80.3132,Neurology,1113,45,REP008,32
+HCP0065,Dr. Meera Kumar,Mumbai,Mumbai Central,18.926,72.8352,Pulmonology,875,42,REP009,18
+HCP0066,Dr. Rahul Shah,Mumbai,Mumbai Central,18.946,72.8352,Cardiology,917,39,REP009,20
+HCP0067,Dr. Anita Pillai,Mumbai,Mumbai Central,18.966,72.8352,Endocrinology,959,48,REP009,22
+HCP0068,Dr. Suresh Gupta,Mumbai,Mumbai Central,18.986,72.8352,Oncology,1001,45,REP009,24
+HCP0069,Dr. Priya Desai,Mumbai,Mumbai Central,18.926,72.8602,Internal Medicine,1043,54,REP009,26
+HCP0070,Dr. Arvind Iyer,Mumbai,Mumbai Central,18.946,72.8602,Neurology,1085,51,REP009,28
+HCP0071,Dr. Sunita Menon,Mumbai,Mumbai Central,18.966,72.8602,Pulmonology,1127,56,REP009,30
+HCP0072,Dr. Vikram Reddy,Mumbai,Mumbai Central,18.986,72.8602,Cardiology,1169,57,REP009,32
+HCP0073,Dr. Deepa Nair,Mumbai,Mumbai Central,18.956,72.8952,Endocrinology,931,26,REP010,18
+HCP0074,Dr. Karthik Rao,Mumbai,Mumbai Central,18.976,72.8952,Oncology,973,27,REP010,20
+HCP0075,Dr. Meera Kumar,Mumbai,Mumbai Central,18.996,72.8952,Internal Medicine,1015,32,REP010,22
+HCP0076,Dr. Rahul Shah,Mumbai,Mumbai Central,19.016,72.8952,Neurology,1057,33,REP010,24
+HCP0077,Dr. Anita Pillai,Mumbai,Mumbai Central,18.956,72.9202,Pulmonology,1099,38,REP010,26
+HCP0078,Dr. Suresh Gupta,Mumbai,Mumbai Central,18.976,72.9202,Cardiology,1141,39,REP010,28
+HCP0079,Dr. Priya Desai,Mumbai,Mumbai Central,18.996,72.9202,Endocrinology,1183,44,REP010,30
+HCP0080,Dr. Arvind Iyer,Mumbai,Mumbai Central,19.016,72.9202,Oncology,1225,45,REP010,32
+HCP0081,Dr. Sunita Menon,Mumbai,Mumbai North,19.006,72.8352,Internal Medicine,987,42,REP011,18
+HCP0082,Dr. Vikram Reddy,Mumbai,Mumbai North,19.026,72.8352,Neurology,1029,39,REP011,20
+HCP0083,Dr. Deepa Nair,Mumbai,Mumbai North,19.046,72.8352,Pulmonology,1071,48,REP011,22
+HCP0084,Dr. Karthik Rao,Mumbai,Mumbai North,19.066,72.8352,Cardiology,1113,45,REP011,24
+HCP0085,Dr. Meera Kumar,Mumbai,Mumbai North,19.006,72.8602,Endocrinology,1155,54,REP011,26
+HCP0086,Dr. Rahul Shah,Mumbai,Mumbai North,19.026,72.8602,Oncology,1197,51,REP011,28
+HCP0087,Dr. Anita Pillai,Mumbai,Mumbai North,19.046,72.8602,Internal Medicine,1239,56,REP011,30
+HCP0088,Dr. Suresh Gupta,Mumbai,Mumbai North,19.066,72.8602,Neurology,1281,57,REP011,32
+HCP0089,Dr. Priya Desai,Mumbai,Mumbai North,19.036,72.8952,Pulmonology,1043,26,REP012,18
+HCP0090,Dr. Arvind Iyer,Mumbai,Mumbai North,19.056,72.8952,Cardiology,1085,27,REP012,20
+HCP0091,Dr. Sunita Menon,Mumbai,Mumbai North,19.076,72.8952,Endocrinology,1127,32,REP012,22
+HCP0092,Dr. Vikram Reddy,Mumbai,Mumbai North,19.096,72.8952,Oncology,1169,33,REP012,24
+HCP0093,Dr. Deepa Nair,Mumbai,Mumbai North,19.036,72.9202,Internal Medicine,1211,38,REP012,26
+HCP0094,Dr. Karthik Rao,Mumbai,Mumbai North,19.056,72.9202,Neurology,1253,39,REP012,28
+HCP0095,Dr. Meera Kumar,Mumbai,Mumbai North,19.076,72.9202,Pulmonology,1295,44,REP012,30
+HCP0096,Dr. Rahul Shah,Mumbai,Mumbai North,19.096,72.9202,Cardiology,1337,45,REP012,32
+HCP0097,Dr. Anita Pillai,Mumbai,Mumbai South,19.086,72.8352,Endocrinology,1099,42,REP013,18
+HCP0098,Dr. Suresh Gupta,Mumbai,Mumbai South,19.106,72.8352,Oncology,1141,39,REP013,20
+HCP0099,Dr. Priya Desai,Mumbai,Mumbai South,19.126,72.8352,Internal Medicine,1183,48,REP013,22
+HCP0100,Dr. Arvind Iyer,Mumbai,Mumbai South,19.146,72.8352,Neurology,1225,45,REP013,24
+HCP0101,Dr. Sunita Menon,Mumbai,Mumbai South,19.086,72.8602,Pulmonology,1267,54,REP013,26
+HCP0102,Dr. Vikram Reddy,Mumbai,Mumbai South,19.106,72.8602,Cardiology,1309,51,REP013,28
+HCP0103,Dr. Deepa Nair,Mumbai,Mumbai South,19.126,72.8602,Endocrinology,1351,56,REP013,30
+HCP0104,Dr. Karthik Rao,Mumbai,Mumbai South,19.146,72.8602,Oncology,1393,57,REP013,32
+HCP0105,Dr. Meera Kumar,Mumbai,Mumbai South,19.116,72.8952,Internal Medicine,1155,26,REP014,18
+HCP0106,Dr. Rahul Shah,Mumbai,Mumbai South,19.136,72.8952,Neurology,1197,27,REP014,20
+HCP0107,Dr. Anita Pillai,Mumbai,Mumbai South,19.156,72.8952,Pulmonology,1239,32,REP014,22
+HCP0108,Dr. Suresh Gupta,Mumbai,Mumbai South,19.176,72.8952,Cardiology,1281,33,REP014,24
+HCP0109,Dr. Priya Desai,Mumbai,Mumbai South,19.116,72.9202,Endocrinology,1323,38,REP014,26
+HCP0110,Dr. Arvind Iyer,Mumbai,Mumbai South,19.136,72.9202,Oncology,1365,39,REP014,28
+HCP0111,Dr. Sunita Menon,Mumbai,Mumbai South,19.156,72.9202,Internal Medicine,1407,44,REP014,30
+HCP0112,Dr. Vikram Reddy,Mumbai,Mumbai South,19.176,72.9202,Neurology,1449,45,REP014,32
+HCP0113,Dr. Deepa Nair,Mumbai,Mumbai West,19.166,72.8352,Pulmonology,1211,42,REP015,18
+HCP0114,Dr. Karthik Rao,Mumbai,Mumbai West,19.186,72.8352,Cardiology,1253,39,REP015,20
+HCP0115,Dr. Meera Kumar,Mumbai,Mumbai West,19.206,72.8352,Endocrinology,1295,48,REP015,22
+HCP0116,Dr. Rahul Shah,Mumbai,Mumbai West,19.226,72.8352,Oncology,1337,45,REP015,24
+HCP0117,Dr. Anita Pillai,Mumbai,Mumbai West,19.166,72.8602,Internal Medicine,1379,54,REP015,26
+HCP0118,Dr. Suresh Gupta,Mumbai,Mumbai West,19.186,72.8602,Neurology,1421,51,REP015,28
+HCP0119,Dr. Priya Desai,Mumbai,Mumbai West,19.206,72.8602,Pulmonology,1463,56,REP015,30
+HCP0120,Dr. Arvind Iyer,Mumbai,Mumbai West,19.226,72.8602,Cardiology,1505,57,REP015,32
+HCP0121,Dr. Sunita Menon,Mumbai,Mumbai West,19.196,72.8952,Endocrinology,1267,26,REP016,18
+HCP0122,Dr. Vikram Reddy,Mumbai,Mumbai West,19.216,72.8952,Oncology,1309,27,REP016,20
+HCP0123,Dr. Deepa Nair,Mumbai,Mumbai West,19.236,72.8952,Internal Medicine,1351,32,REP016,22
+HCP0124,Dr. Karthik Rao,Mumbai,Mumbai West,19.256,72.8952,Neurology,1393,33,REP016,24
+HCP0125,Dr. Meera Kumar,Mumbai,Mumbai West,19.196,72.9202,Pulmonology,1435,38,REP016,26
+HCP0126,Dr. Rahul Shah,Mumbai,Mumbai West,19.216,72.9202,Cardiology,1477,39,REP016,28
+HCP0127,Dr. Anita Pillai,Mumbai,Mumbai West,19.236,72.9202,Endocrinology,1519,44,REP016,30
+HCP0128,Dr. Suresh Gupta,Mumbai,Mumbai West,19.256,72.9202,Oncology,1561,45,REP016,32

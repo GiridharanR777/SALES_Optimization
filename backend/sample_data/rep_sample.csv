@@ -1,0 +1,17 @@
+rep_id,rep_name,city,region,capacity,lat,lng,medicine_type,medicine
+REP001,Sales Rep 1,Chennai,Chennai East,13,12.9627,80.2407,Anti-Diabetic,Metformin
+REP002,Sales Rep 2,Chennai,Chennai East,14,12.9927,80.3007,Cardiovascular,Atorvastatin
+REP003,Sales Rep 3,Chennai,Chennai West,15,13.0427,80.2407,Respiratory Care,Budesonide
+REP004,Sales Rep 4,Chennai,Chennai West,12,13.0727,80.3007,Gastroenterology,Pantoprazole
+REP005,Sales Rep 5,Chennai,Chennai North,13,13.1227,80.2407,Orthopedics & Pain,Aceclofenac
+REP006,Sales Rep 6,Chennai,Chennai North,14,13.1527,80.3007,Neuro-Psychiatry,Pregabalin
+REP007,Sales Rep 7,Chennai,Chennai South,15,13.2027,80.2407,Oncology Care,Imatinib
+REP008,Sales Rep 8,Chennai,Chennai South,12,13.2327,80.3007,General Medicine & Anti-Infective,Amoxicillin
+REP009,Sales Rep 9,Mumbai,Mumbai Central,13,18.956,72.8477,Anti-Diabetic,Glimepiride
+REP010,Sales Rep 10,Mumbai,Mumbai Central,14,18.986,72.9077,Cardiovascular,Telmisartan
+REP011,Sales Rep 11,Mumbai,Mumbai North,15,19.036,72.8477,Respiratory Care,Montelukast
+REP012,Sales Rep 12,Mumbai,Mumbai North,12,19.066,72.9077,Gastroenterology,Domperidone
+REP013,Sales Rep 13,Mumbai,Mumbai South,13,19.116,72.8477,Orthopedics & Pain,Diclofenac
+REP014,Sales Rep 14,Mumbai,Mumbai South,14,19.146,72.9077,Neuro-Psychiatry,Escitalopram
+REP015,Sales Rep 15,Mumbai,Mumbai West,15,19.196,72.8477,Oncology Care,Capecitabine
+REP016,Sales Rep 16,Mumbai,Mumbai West,12,19.226,72.9077,General Medicine & Anti-Infective,Cefixime

@@ -1,0 +1,14 @@
+# AWS Region and Environment Settings
+aws_region   = "us-east-1"
+environment  = "production"
+project_name = "territoryiq"
+
+# Database Configuration
+db_name           = "territoryiq"
+db_username       = "territoryiq_admin"
+db_password       = "YourStrongPasswordHere123!"
+db_instance_class = "db.t4g.micro"
+
+# API Keys & Secrets
+groq_api_key = "gsk_your_groq_api_key_here"
+jwt_secret   = "your_random_64_character_jwt_secret_key_here"
